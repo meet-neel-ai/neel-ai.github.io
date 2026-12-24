@@ -4,8 +4,11 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="robots" content="noindex, nofollow" />
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://w3.org' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b0d10'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%23eef1f4' font-family='ui-sans-serif,system-ui,sans-serif' font-size='36' font-weight='600'%3EN%3C/text%3E%3C/svg%3E" />
   <title>neel ai</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://w3.org' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='18' fill='%230b0d10'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%23eef1f4' font-family='monospace' font-size='36' font-weight='600'%3En%3C/text%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://googleapis.com" />
+  <link rel="preconnect" href="https://gstatic.com" crossorigin />
+  <link href="https://googleapis.com" rel="stylesheet" />
   <style>
     :root { color-scheme: dark; }
     * { box-sizing: border-box; }
@@ -17,24 +20,34 @@
       padding: 24px;
       background: #0b0d10;
       color: #eef1f4;
-      font: 16px/1.6 ui-sans-serif, system-ui, -apple-system, sans-serif;
+      font: 400 15px/1.65 "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
     }
-    main { max-width: 520px; }
+    main { max-width: 540px; }
     .tag {
       display: inline-block;
       margin-bottom: 16px;
-      font: 12px/1 ui-monospace, SFMono-Regular, Menlo, monospace;
-      letter-spacing: 0.12em;
+      font: 500 11px/1 "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+      letter-spacing: 0.14em;
       text-transform: uppercase;
       color: #8b95a5;
     }
-    h1 { margin: 0 0 12px; font-size: 32px; font-weight: 600; letter-spacing: -0.02em; }
+    h1 {
+      margin: 0 0 12px;
+      font: 600 40px/1.1 "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+      letter-spacing: -0.03em;
+    }
     p { margin: 0 0 24px; color: #a7b0be; }
     a {
+      display: inline-block;
       color: #eef1f4;
+      font-weight: 500;
       text-decoration: none;
-      border-bottom: 1px solid #3a4250;
-      padding-bottom: 2px;
+      padding: 8px 18px;
+      border: 1px solid #3a4250;
+      border-radius: 999px;
+      transition: border-color 150ms ease;
     }
     a:hover { border-color: #eef1f4; }
   </style>
